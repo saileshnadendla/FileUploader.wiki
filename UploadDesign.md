@@ -1,4 +1,4 @@
-## File Upload System – Control Flow
+## File Upload System – Upload Flow
 
 ```mermaid
 sequenceDiagram
