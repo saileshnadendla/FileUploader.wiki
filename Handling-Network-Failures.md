@@ -22,7 +22,7 @@ sequenceDiagram
     %% --- Worker Processing Phase ---
     Worker ->> Redis: Fetch job
     Redis --x Worker: Connection failed
-    Worker ->> Worker: Retry 3 times with backoff
+    Worker ->> Worker: Retry with backoff
     note over Worker: If still down, job stays in Redis
     Redis -->> Worker: Connection restored
     Worker ->> Redis: Successfully fetch job
